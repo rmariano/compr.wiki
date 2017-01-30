@@ -7,6 +7,7 @@ Short term goals
 
 - [ ] Full documentation of the project
 - [ ] Full CI (coverage, tests, linters, etc.)
+- [ ] mypy
 
 
 Mid-term goals
