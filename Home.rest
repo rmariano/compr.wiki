@@ -1,0 +1,22 @@
+Welcome to the compr wiki!
+
+Roadmap
+-------
+
+Short term goals
+
+- [ ] Full documentation of the project
+- [ ] Full CI (coverage, tests, linters, etc.)
+
+
+Mid-term goals
+
+- [ ] First alpha published in pypi
+- [ ] Performance tests
+- [ ] change underlying implementation for mmap
+- [ ] support for multiple files
+
+Long term goals
+
+- [ ] Implementation of coroutines: asyncio/uvloop
+- [ ] Package for Linux distributions (.deb/.rpm) & distribute!
