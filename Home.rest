@@ -1,4 +1,4 @@
-Welcome to the compr wiki!
+Welcome to the ``compr`` wiki!
 
 Roadmap
 -------
@@ -14,10 +14,12 @@ Mid-term goals
 
 - [ ] First alpha published in pypi
 - [ ] Performance tests
-- [ ] change underlying implementation for mmap
-- [ ] support for multiple files
+- [ ] change underlying implementation for ``mmap``
+   * compare performance of previous implementation vs. ``mmap``
+- [ ] support for multiple files (compress & extract multiple files in parallel)
 
 Long term goals
 
 - [ ] Implementation of coroutines: asyncio/uvloop
+   * ``async def`` all the things! 😄 
 - [ ] Package for Linux distributions (.deb/.rpm) & distribute!
