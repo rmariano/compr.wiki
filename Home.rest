@@ -6,13 +6,13 @@ Roadmap
 Short term goals
 
 - [ ] Full documentation of the project
-- [ ] Full CI (coverage, tests, linters, etc.)
-- [ ] mypy
+- [X] Full CI (coverage, tests, linters, etc.)
+- [X] mypy
 
 
 Mid-term goals
 
-- [ ] First alpha published in pypi
+- [X] First alpha published in pypi
 - [ ] Performance tests
 - [ ] change underlying implementation for ``mmap``
    * compare performance of previous implementation vs. ``mmap``
@@ -21,5 +21,5 @@ Mid-term goals
 Long term goals
 
 - [ ] Implementation of coroutines: asyncio/uvloop
-   * ``async def`` all the things! 😄 
+   * ``async def`` all the things!
 - [ ] Package for Linux distributions (.deb/.rpm) & distribute!
